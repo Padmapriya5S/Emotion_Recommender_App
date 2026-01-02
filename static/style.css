@@ -1,0 +1,58 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 20px;
+    transition: background 1s ease;
+}
+
+/* Emotion-based backgrounds */
+body.joy { background: linear-gradient(135deg, #fceabb, #f8b500); }
+body.sadness { background: linear-gradient(135deg, #83a4d4, #b6fbff); }
+body.anger { background: linear-gradient(135deg, #ff6a00, #ee0979); }
+body.fear { background: linear-gradient(135deg, #232526, #414345); }
+body.love { background: linear-gradient(135deg, #ff9a9e, #fecfef); }
+body.surprise { background: linear-gradient(135deg, #8e2de2, #4a00e0); }
+body.neutral { background: linear-gradient(135deg, #d3cce3, #e9e4f0); }
+
+h1 {
+    font-size: 2.5em;
+    margin-bottom: 20px;
+}
+
+textarea {
+    width: 60%;
+    padding: 10px;
+    font-size: 1em;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+}
+
+button {
+    margin-top: 15px;
+    padding: 12px 25px;
+    font-size: 1.1em;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    background: #4facfe;
+    color: white;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #00f2fe;
+}
+
+/* Recommendation cards */
+.recommendation-box {
+    margin: 20px auto;
+    padding: 20px;
+    width: 60%;
+    border-radius: 15px;
+    background: rgba(255, 255, 255, 0.8);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+h2, h3 {
+    margin-top: 15px;
+}

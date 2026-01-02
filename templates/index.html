@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Emotion-Based Recommender</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body class="{{ emotion|lower }}">
+    <div class="container">
+        <h1>🎭 Emotion-Based Song, Poem & Quote Recommender</h1>
+        
+        <form method="POST">
+            <textarea name="user_text" rows="5" placeholder="Type your thoughts here..."></textarea>
+            <br>
+            <button type="submit">Analyze Emotion</button>
+        </form>
+
+        {% if emotion %}
+            <div class="recommendation-box">
+                <h2>🎯 Detected Emotion: {{ emotion }}</h2>
+
+                <h3>🎵 Songs:</h3>
+                <ul>
+                    {% for song in songs %}
+                        <li><a href="{{ song.url }}" target="_blank">{{ song.name }} by {{ song.artist }}</a></li>
+                    {% endfor %}
+                </ul>
+
+                <h3>📜 Poems:</h3>
+                <ul>
+                    {% for poem in poems %}
+                        <li>{{ poem }}</li>
+                    {% endfor %}
+                </ul>
+
+                <h3>💬 Quotes:</h3>
+                <ul>
+                    {% for quote in quotes %}
+                        <li>{{ quote }}</li>
+                    {% endfor %}
+                </ul>
+            </div>
+        {% endif %}
+    </div>
+</body>
+
+</html>
